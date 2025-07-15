@@ -1,0 +1,138 @@
+			=====================================================
+						4. Bitwise OR Operator ( | )
+			=====================================================
+=>Syntax:      Var1 | Var2
+=>The Functionality of Bitwise OR Operator ( | ) is Show Bellow
+			=====================================================
+					Var1			Var2			Var1 | Var2
+			=====================================================
+					0			1				1			
+					1			0				1	
+					0			0				0
+					1			1				1
+			=====================================================
+-------------------------------
+Examples1
+-------------------------------
+>>> 0|1----------------1
+>>> 1|0----------------1
+>>> 0|0----------------0
+>>> 1|1----------------1
+--------------------------------------
+Examples2
+--------------------------------------
+>>>a=4---------------------0100
+>>>b=3---------------------0011
+				-----------------
+>>>c=a|b-----------------0111---------Result is 7
+>>>print(c)-----------7
+----------------------------
+>>> a=5
+>>> b=4
+>>> c=a|b
+>>> print(c)------------5
+-------------------------------------
+>>> print(10|15)---------15
+>>> print(15|10)---------15
+>>> print(30|20)---------30
+>>> print(20|30)---------30
+-----------
+>>> 30 or 20----------30
+>>> 20 or 30----------20
+--------------------------------------------
+Most Imp
+--------------------------------------------
+>>> s1={10,20,30}
+>>> s2={15,20,35}
+>>> s3=s1|s2 # Bitwise OR Operator (|)
+>>> print(s3,type(s3))-------------{10,20,30,15,35} <class 'set'>
+--------------
+>>> s1={"Apple","Mango"}
+>>> s2={"Mango","Kiwi"}
+>>> s3=s1|s2 # # Bitwise OR Operator (|)
+>>> print(s3,type(s3))-----------------{"Apple",'Mango','Kiwi} <class 'set'>
+-------------------
+>>> s1={1.2,3.4}
+>>> s2={4.5,6.7}
+>>> s3=s1|s2
+>>> print(s3,type(s3))-------------{1.2,3.4,4.5,6.7}  <class 'set'>
+------------------------
+>>> "Apple"|"Mango"------------TypeError: unsupported operand type(s) for &: 'str' and 'str'
+>>> "apple" or "mango"----------'apple'
+>>> 1.2|3.4------------------TypeError: unsupported operand type(s) for &: 'float' and 'float'
+>>> 1.2 | 3.4--------------1.2
+============================================x==================================================
+
+Note:
+Note:
+- On Set level only we can apply for float or string in And OR operators, Individually we cannot
+- On set Bitwise OR operator (|) is equal to union (choose only unique values )
+- There is difference between logical OR operator and bitwise OR (|) operator
+✅ Logical or Operator
+Used to evaluate truthiness of values (like booleans or numbers)
+
+Returns the first truthy value, or the last one if all are falsy
+
+Works on any data type, not just integers
+
+Short-circuits: Stops evaluating as soon as it finds a truthy value
+
+🔸 Example:
+python
+Copy
+Edit
+20 or 30   # Output: 20
+0 or 30    # Output: 30
+0 or 0     # Output: 0
+🔍 Rule:
+python
+Copy
+Edit
+A or B → if A is truthy, return A; else return B
+✅ Bitwise OR (|) Operator
+Used to perform bitwise operations between integers
+
+Works only on integers or booleans
+
+Compares each bit of the binary representation of the numbers
+
+Returns a new integer
+
+🔸 Example:
+python
+Copy
+Edit
+20 | 30
+Binary:
+
+markdown
+Copy
+Edit
+20 = 10100  
+30 = 11110  
+------------
+     11110 → which is 30
+Result:
+python
+Copy
+Edit
+20 | 30  # Output: 30
+🔄 Side-by-Side Comparison
+| Feature | or (Logical OR) | | (Bitwise OR) |
+|--------------------|---------------------|--------------------------|
+| Purpose | Truthy evaluation | Bit-level comparison |
+| Works On | Any data type | Integers or booleans |
+| Returns | First truthy or last falsy | Integer with OR'd bits |
+| Short-circuits? | ✅ Yes | ❌ No |
+| Example | 20 or 30 → 20 | 20 | 30 → 30 |
+
+🧪 Example in Code:
+python
+Copy
+Edit
+print(20 or 30)   # Logical OR → Output: 20
+print(20 | 30)    # Bitwise OR → Output: 30
+🧠 Summary:
+Use or when you're deciding between values based on truthiness
+
+Use | when you want to combine bits at the binary level

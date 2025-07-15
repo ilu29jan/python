@@ -1,0 +1,122 @@
+			=====================================================
+						4. Bitwise And Operator ( & )
+			=====================================================
+=>Syntax:      Var1 & Var2
+=>The Functionality of Bitwise AND Operator ( & ) is Show Bellow
+			=====================================================
+					Var1			Var2			Var1 & Var2
+			=====================================================
+					0			1				0				
+					1			0				0	
+					0			0				0
+					1			1				1
+			=====================================================
+-------------------------------
+Examples1
+-------------------------------
+>>> 0&1----------------0  
+>>> 10&15 ------------- 10   ( below explained)
+==========================================
+   1010   (10)
+&  1111   (15)
+-------
+   1010   (Result)
+   1010 in binary = 10 in decimal
+===========================================
+
+>>> 1&0----------------0
+>>> 0&0----------------0
+>>> 1&1----------------1
+--------------------------------------
+Examples2
+--------------------------------------
+>>>a=4---------------------0100
+>>>b=3---------------------0011
+				-----------------
+>>>c=a&b-----------------0000---------Result is 0
+>>>print(c)-----------0
+>>> print(10&15)---------10
+>>> print(15&10)---------10
+>>> print(30&20)---------20
+>>> print(20&30)---------20
+-----------
+>>> 30 and 20----------20
+>>> 20 and 30----------30
+--------------------------------------------
+Most Imp
+--------------------------------------------
+>>> s1={10,20,30}
+>>> s2={15,20,35}
+>>> s3=s1&s2 # Bitwise AND Operator (&)
+>>> print(s3,type(s3))-------------{20} <class 'set'>
+--------------
+>>> s1={"Apple","Mango"}
+>>> s2={"Mango","Kiwi"}
+>>> s3=s1&s2 # # Bitwise AND Operator (&)
+>>> print(s3,type(s3))-----------------{'Mango'} <class 'set'>
+-------------------
+>>> s1={1.2,3.4}
+>>> s2={4.5,6.7}
+>>> s3=s1&s2
+>>> print(s3,type(s3))-------------set() <class 'set'>
+------------------------
+>>> "Apple"&"Mango"------------TypeError: unsupported operand type(s) for &: 'str' and 'str'
+>>> "apple" and "mango"----------'mango'
+>>> 1.2&3.4------------------TypeError: unsupported operand type(s) for &: 'float' and 'float'
+>>> 1.2 and 3.4--------------3.4
+============================================x==================================================
+
+
+Note:
+- On Set level only we can apply for float or string in And OR operators, Individually we cannot
+- On set Bitwise And operator (&) is equal to intersection (choose only common values )
+- There is difference between logical and operator and bitwise and (&) operator
+
+1. Logical AND (and)
+Used for truth-value testing (booleans or general values)
+
+Returns one of the original operands
+
+Short-circuits: If the first operand is falsy, it returns it immediately
+
+✅ Example:
+python
+Copy
+Edit
+10 and 20  # Both are truthy → returns 20
+0 and 20   # 0 is falsy → returns 0
+Expression	Output
+10 and 20	20
+0 and 20	0
+20 and 0	0
+
+🔸 2. Bitwise AND (&)
+Works at the bit level
+
+Compares the binary representation of numbers bit by bit
+
+Returns a new number based on the bitwise AND operation
+
+✅ Example:
+python
+Copy
+Edit
+10 & 20
+Binary:
+
+markdown
+Copy
+Edit
+  1010   (10)
+& 10100  (20)
+-------
+  00000  → 0
+Expression	Output
+10 & 20	0
+10 & 15	10
+7 & 3	3
+
+🔍 Summary Table
+Operator	Type	Works On	Returns	Short-Circuits?
+and	Logical AND	Truthy/falsy values	First falsy or last truthy	✅ Yes
+&	Bitwise AND	Integers	Integer (bitwise result)	❌ No

@@ -1,0 +1,45 @@
+			=======================================================
+				1. Bitwise Left Shift Operator ( << )
+			=======================================================
+Syntax:	varname = Given Number << No. of Bits
+formula - a * (2 ** n) 
+--------------------
+Explanation:
+--------------------
+The Execution Process of Bitwise LeftShift Operator ( << ) is that "It Moves Number of Bits Towards Left Side By Adding Number of Zeros (Number of Zeros=Depending No. Of bits we Flipped-off) at Right Side.
+
+-------------------------------
+Examples
+-------------------------------
+>>> a=10
+>>> b=a<<3
+>>> print(b)------------80
+>>> print(4<<3)-------32
+>>> print(9<<2)-------36
+>>> print(10<<0)-----10
+>>> print(10.3<<2)-----------TypeError: unsupported operand type(s) for <<: 'float' and 'int'
+========================================x===============================================================
+
+			==================================================
+				2. Bitwise RightShift Operator ( >> )
+			==================================================
+Syntax:     varname=Given Data >> No. of Bits 
+Formula -  a // (2 ** n)
+
+--------------------
+Explanation:
+--------------------
+The Execution Process of Bitwise Right Shift Operator ( >> ) is that "It Moves Number of Bits Towards Right Side By Adding Number of Zeros (Number of Zeros=Depending No. Of bits we Flipped-off) at Left  Side.
+-------------------------------
+Examples
+-------------------------------
+>>> a=10
+>>> b=a>>3
+>>> print(b)---------1
+>>> print(16>>2)---4
+>>> print(32>>3)---4
+>>> print(32>>2)---8
+>>> print(32>>0)---32
+>>> print(80.5<<4)----------TypeError: unsupported operand type(s) for <<: 'float' and 'int'
+=============================================================================
+

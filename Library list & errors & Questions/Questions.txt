@@ -1,0 +1,3 @@
+1. DO the conversions in between Decimal, Binary, Octal and HexaDeciamal values
+2. how to remove duplicates from list or tuple---- answer is convert them to set
+3. 
