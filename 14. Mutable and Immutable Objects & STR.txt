@@ -13,7 +13,7 @@ Immutable Object
 		a) Immutable Object Content Can't be modified at Same Address (Value Can be Modified But whose Modified values															stored at Different Address)
 		b) Immutable Object does not support Item Assigment (TypeError)
 
-Examples: int, float,bool.complex, str, bytes, range,tuple,set,frozenset
+Examples: int, float,bool,complex, str, bytes, range,tuple,set,frozenset
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
